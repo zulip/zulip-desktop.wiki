@@ -1,1 +1,2 @@
-Welcome to the zulip-electron wiki!
+# Installation instructions 
+* [Windows](https://github.com/zulip/zulip-electron/wiki/Installation)
