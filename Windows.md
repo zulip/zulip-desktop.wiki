@@ -5,6 +5,10 @@
 * [Git](http://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * [Node.js](https://nodejs.org) >= v6.9.0
 
+Followings are optional yet recommended Prerequisites
+* [cmder](https://github.com/cmderdev/cmder)
+* [chocolatey](https://chocolatey.org/)
+
 ## System specific dependencies
 
 * use only 32bit or 64bit for all of the installers, do not mix architectures
