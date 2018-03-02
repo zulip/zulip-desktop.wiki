@@ -5,7 +5,7 @@
 * [Git](http://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * [Node.js](https://nodejs.org) >= v6.9.0
 
-Followings are optional yet recommended Prerequisites
+Followings are optional yet recommended prerequisites -
 * [cmder](https://github.com/cmderdev/cmder)
 * [chocolatey](https://chocolatey.org/)
 
